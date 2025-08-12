@@ -1,10 +1,13 @@
 ### Personal Finance Dashboard
 
+![alt text](<personal finance.png>)
+
 A cross‑platform Flutter app to track income and expenses, visualize spending by category, and get a monthly overview — all local, offline-first.
 
 ---
 
 ### Features
+
 - **Dashboard overview**: Monthly totals for income, expenses, and net balance; quick recent transactions; expense pie chart.
 - **Month navigation**: Jump between months with previous/next controls; pull-to-refresh to recalc summaries.
 - **Transactions**: View all transactions for the selected month.
@@ -15,6 +18,7 @@ A cross‑platform Flutter app to track income and expenses, visualize spending 
 ---
 
 ### Tech stack
+
 - **Flutter** (Material 3)
 - **Dart** (SDK constraint in `pubspec.yaml`)
 - **State management**: `getx`
@@ -25,6 +29,7 @@ A cross‑platform Flutter app to track income and expenses, visualize spending 
 ---
 
 ### Screenshots
+
 Add screenshots under `screenshots/` and reference them here.
 
 ```md
@@ -35,11 +40,14 @@ Add screenshots under `screenshots/` and reference them here.
 ---
 
 ### Getting started
+
 - **Prerequisites**:
+
   - Flutter SDK installed and on PATH
   - A target device or emulator (Android/iOS/Web/Desktop)
 
 - **Setup**:
+
   1. Clone the repo
   2. Open the project
   3. Install dependencies:
@@ -48,6 +56,7 @@ Add screenshots under `screenshots/` and reference them here.
      ```
 
 - **Run**:
+
   - Mobile/Desktop:
     ```bash
     flutter run
@@ -74,6 +83,7 @@ Add screenshots under `screenshots/` and reference them here.
 ---
 
 ### Project structure (high-level)
+
 ```text
 lib/
   main.dart                      # App entry, theme, splash, GetX navigation
@@ -104,9 +114,11 @@ lib/
 ---
 
 ### Data storage
+
 Local SQLite database (`sqflite`), created at first run.
 
 Tables:
+
 ```sql
 -- transactions
 id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -126,6 +138,7 @@ Seeded default categories include: Food, Education, Shopping, Entertainment, Hea
 ---
 
 ### Architecture notes
+
 - **GetX** for navigation and reactive state (e.g., monthly summaries, charts, and lists).
 - **DB helpers** encapsulate SQLite reads/writes per feature.
 - **Models** are simple JSON mappers used across DB and UI layers.
@@ -133,13 +146,16 @@ Seeded default categories include: Food, Education, Shopping, Entertainment, Hea
 ---
 
 ### Configuration
+
 - Currency symbol currently displayed as `₹` in UI. Adjust labels/formatting as needed for your locale.
 - Initial categories are auto-inserted on first DB creation.
 
 ---
 
 ### Testing
+
 Run widget tests:
+
 ```bash
 flutter test
 ```
@@ -147,6 +163,7 @@ flutter test
 ---
 
 ### Roadmap ideas
+
 - **Budgets**: monthly category budgets and alerts
 - **Exports**: CSV/Excel export of transactions
 - **Recurring transactions**: auto-generate monthly incomes/expenses
@@ -155,6 +172,7 @@ flutter test
 ---
 
 ### Acknowledgements
+
 - [`get`](https://pub.dev/packages/get)
 - [`sqflite`](https://pub.dev/packages/sqflite)
 - [`fl_chart`](https://pub.dev/packages/fl_chart)
